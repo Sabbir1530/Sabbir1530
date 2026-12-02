@@ -15,7 +15,7 @@ I enjoy building projects, debugging, and learning new things every day.
 ---
 
 ## 🛠 Tech Stack
-- **Frontend:** HTML, CSS  
+- **Frontend:** HTML, CSS, React.js
 - **Languages:** Python, C, C++, Java, JavaScript, PHP 
 - **Mobile:** Flutter  
 - **Backend:** Node.js  
